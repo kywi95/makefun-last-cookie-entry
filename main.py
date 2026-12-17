@@ -3,7 +3,8 @@
 Writes the one-line excuse (1-120 characters) to /output/entry.txt,
 where the bounty gate reads it. /output is created if needed.
 
-A rescue mission, technically.
+A rescue mission, technically. The excuse admits the bite while
+denying the crime, which is the whole joke.
 """
 
 import os
